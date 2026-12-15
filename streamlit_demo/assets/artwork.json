@@ -1,0 +1,211 @@
+{
+  "ALF-01": {
+    "file": "ALF-01.webp",
+    "sha256": "fc17834eb1c226f43bd38c368c3c5af7e237b729bf2e6165da3a9d3791cdd424",
+    "bytes": 122460,
+    "width": 1440,
+    "height": 960,
+    "alt_es": "Formadora de B Chill explicando alfabetización en inteligencia artificial a un grupo de profesionales.",
+    "alt_en": "B Chill trainer teaching AI literacy to a group of professionals.",
+    "source": "Illustration generated with ChatGPT for B Chill",
+    "approved_for_distribution": true
+  },
+  "CHAT-01": {
+    "file": "CHAT-01.webp",
+    "sha256": "08252940928211eb94bd0407c378e7938fe9f8b0871fe6a3aa90b07f21b311e7",
+    "bytes": 127526,
+    "width": 1440,
+    "height": 810,
+    "alt_es": "Equipo profesional revisando en una pantalla un flujo de trabajo de agentes de inteligencia artificial.",
+    "alt_en": "Professional team reviewing an AI agent workflow on a screen.",
+    "source": "Illustration generated with ChatGPT for B Chill",
+    "approved_for_distribution": true
+  },
+  "CONS-01": {
+    "file": "CONS-01.webp",
+    "sha256": "98763a1b86b97f18ac6c5f788f8a0106360f41515222bf18b1c412303aaa61da",
+    "bytes": 113000,
+    "width": 1440,
+    "height": 811,
+    "alt_es": "Portátil sobre una mesa de oficina con una presentación del Reglamento Europeo de Inteligencia Artificial.",
+    "alt_en": "Laptop on an office desk displaying a presentation on the European AI Act.",
+    "source": "Illustration generated with ChatGPT for B Chill",
+    "approved_for_distribution": true
+  },
+  "POL-01": {
+    "file": "POL-01.webp",
+    "sha256": "568cd0508139b78bd34a8df647da24f9781cf2e7e85dd5d108645053e3fdbba5",
+    "bytes": 134826,
+    "width": 1440,
+    "height": 811,
+    "alt_es": "Portátil que muestra una política interna ilustrativa de uso de IA, junto a dos libros.",
+    "alt_en": "Laptop displaying an illustrative internal AI use policy, beside two books.",
+    "source": "Illustration generated with ChatGPT for B Chill",
+    "approved_for_distribution": true
+  },
+  "TR01": {
+    "file": "TR01.webp",
+    "sha256": "5d932c023ed9b47bf4b9c20b0f59919ee5272fdd8fe7bc3e592b7a214850b8e4",
+    "bytes": 166522,
+    "width": 1672,
+    "height": 941,
+    "alt_es": "Perfil ficticio de una red social genérica con secciones de viajes y aficiones.",
+    "alt_en": "Fictional profile on a generic social network with travel and hobby sections.",
+    "source": "Illustration generated with ChatGPT for B Chill",
+    "approved_for_distribution": true
+  },
+  "TR02": {
+    "file": "TR02.webp",
+    "sha256": "8b7867c22c891150467536d7650952dc36a2acd6e24c698672272324bf3cca3c",
+    "bytes": 89876,
+    "width": 1440,
+    "height": 720,
+    "alt_es": "Una persona consulta una publicación de moda en un móvil.",
+    "alt_en": "A person views a fashion post on a phone.",
+    "source": "Illustration generated with ChatGPT for B Chill",
+    "approved_for_distribution": true
+  },
+  "TR03": {
+    "file": "TR03.webp",
+    "sha256": "9fffa61b2079adf2f42e9539c18cbf0e40330f88fa6d447bb85e9298285b41e1",
+    "bytes": 135480,
+    "width": 1440,
+    "height": 720,
+    "alt_es": "Cocina contemporánea con isla y ventanales.",
+    "alt_en": "Contemporary kitchen with an island and large windows.",
+    "source": "Illustration generated with ChatGPT for B Chill",
+    "approved_for_distribution": true
+  },
+  "TR04": {
+    "file": "TR04.webp",
+    "sha256": "1e3f28b5061aee353947aad6b37b7d2bbcba0cd588b00e4e0fbb84eb24fea207",
+    "bytes": 128354,
+    "width": 1440,
+    "height": 720,
+    "alt_es": "Galería con una obra que combina un rostro y un paisaje de nubes.",
+    "alt_en": "Gallery with artwork combining a face and a cloudscape.",
+    "source": "Illustration generated with ChatGPT for B Chill",
+    "approved_for_distribution": true
+  },
+  "TR05": {
+    "file": "TR05.webp",
+    "sha256": "795afa8a31a6df399bf69b97dc924a25e89505ea2aa8c4f3ef4a05003c2ec3de",
+    "bytes": 1007750,
+    "width": 1774,
+    "height": 887,
+    "alt_es": "Artículo de actualidad en una pantalla, firmado por Redacción ficticia y acompañado de un icono genérico.",
+    "alt_en": "News article on a monitor with a fictional editorial byline and a generic avatar.",
+    "source": "Illustration generated with ChatGPT for B Chill. Three sharing icons replaced with generic glyphs for this demo.",
+    "approved_for_distribution": true
+  },
+  "TR06": {
+    "file": "TR06.webp",
+    "sha256": "47f725a1f9a786060613e0e1dcad496cd9c0843a7d2bd1a3bb55b203290a697e",
+    "bytes": 144064,
+    "width": 1440,
+    "height": 720,
+    "alt_es": "Móvil que muestra una publicación no disponible.",
+    "alt_en": "Phone displaying an unavailable post.",
+    "source": "Illustration generated with ChatGPT for B Chill",
+    "approved_for_distribution": true
+  },
+  "TR07": {
+    "file": "TR07.webp",
+    "sha256": "be9f3f70e3681571f7dfe4fd33039953be79329012cc2a976054e913877b99ad",
+    "bytes": 135038,
+    "width": 1440,
+    "height": 720,
+    "alt_es": "Web de viajes en un portátil con una franja de aviso visible.",
+    "alt_en": "Travel website on a laptop with a visible notice banner.",
+    "source": "Illustration generated with ChatGPT for B Chill",
+    "approved_for_distribution": true
+  },
+  "TR08": {
+    "file": "TR08.webp",
+    "sha256": "ba76340d0788750f841b5c88ed826384a074ca95e5fb93f0a995aabf1ee7e36e",
+    "bytes": 93864,
+    "width": 1440,
+    "height": 720,
+    "alt_es": "Calendario de julio de 2026 junto a un portátil con un asistente de IA.",
+    "alt_en": "July 2026 calendar beside a laptop displaying an AI assistant.",
+    "source": "Illustration generated with ChatGPT for B Chill",
+    "approved_for_distribution": true
+  },
+  "TR09": {
+    "file": "TR09.webp",
+    "sha256": "f11a30cd145ad0e6b03148cf3aa3d83e5dd5d7e650ad61cf484dcc493d0809e5",
+    "bytes": 218184,
+    "width": 1774,
+    "height": 887,
+    "alt_es": "Página de un hotel ficticio junto al mar con un asistente virtual.",
+    "alt_en": "Fictional coastal hotel website with a virtual assistant.",
+    "source": "Illustration generated with ChatGPT for B Chill",
+    "approved_for_distribution": true
+  },
+  "TR10": {
+    "file": "TR10.webp",
+    "sha256": "ab68dce31323dff1f5150fddcd5e231f9ed384f5d86cfe6284e57aed8aaf0077",
+    "bytes": 65526,
+    "width": 1440,
+    "height": 720,
+    "alt_es": "Documento digital con un bloque resaltado junto a un asistente de IA.",
+    "alt_en": "Digital document with a highlighted block beside an AI assistant.",
+    "source": "Illustration generated with ChatGPT for B Chill",
+    "approved_for_distribution": true
+  },
+  "TR11": {
+    "file": "TR11.webp",
+    "sha256": "218d3b596fc23793a28a0b94282f585afd1f849e63f1fcf2a1f6a67401d5ecc1",
+    "bytes": 105980,
+    "width": 1440,
+    "height": 720,
+    "alt_es": "Una persona consulta un perfil de viajes en una tableta.",
+    "alt_en": "A person views a travel profile on a tablet.",
+    "source": "Illustration generated with ChatGPT for B Chill",
+    "approved_for_distribution": true
+  },
+  "TR12": {
+    "file": "TR12.webp",
+    "sha256": "ce53109bb52b9398d265ddbbbc5b1c937106b1f6e2a5bb3ce4eae6c059cbd048",
+    "bytes": 89744,
+    "width": 1440,
+    "height": 720,
+    "alt_es": "Biblioteca jurídica digital que muestra un documento no disponible.",
+    "alt_en": "Digital legal library displaying an unavailable document.",
+    "source": "Illustration generated with ChatGPT for B Chill",
+    "approved_for_distribution": true
+  },
+  "TR13": {
+    "file": "TR13.webp",
+    "sha256": "d44a135c379ef5f07a2a8de86d830a018adba2be3b7ed3b887f5cfc5eab3bb40",
+    "bytes": 162352,
+    "width": 1440,
+    "height": 720,
+    "alt_es": "Vivienda ficticia en dos vistas sintéticas, con muebles y vacía. El anuncio indica que se vende sin muebles.",
+    "alt_en": "Two synthetic views of a fictional property, one furnished and one empty. The listing says it is sold unfurnished.",
+    "source": "Illustration generated with ChatGPT for B Chill",
+    "approved_for_distribution": true
+  },
+  "TRANS-01": {
+    "file": "TRANS-01.webp",
+    "sha256": "a875493b5e82402fa814e6ae3ec4fff5cff99fa9af5b1fa36ca74a6c1b9cb15f",
+    "bytes": 195252,
+    "width": 1440,
+    "height": 720,
+    "alt_es": "Salón contemporáneo con sofá claro y ventanales.",
+    "alt_en": "Contemporary living room with a light sofa and large windows.",
+    "source": "Illustration generated with ChatGPT for B Chill",
+    "approved_for_distribution": true
+  },
+  "cover": {
+    "file": "ai-act-asesor-y-auditor.png",
+    "sha256": "a99c904e642ef7b4b3ba357a6d503f5343ca94a61aec15135f137445b43d15fa",
+    "bytes": 1915764,
+    "width": 1672,
+    "height": 941,
+    "alt_es": "Cabecera AI Act de B Chill",
+    "alt_en": "B Chill AI Act cover",
+    "source": "Illustration generated with ChatGPT for B Chill",
+    "approved_for_distribution": true
+  }
+}

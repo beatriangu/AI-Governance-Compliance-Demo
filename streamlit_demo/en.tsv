@@ -1,0 +1,367 @@
+Inicio	Home
+Evaluación	Assessment
+Metodología	Methodology
+Arquitectura	Architecture
+Casos de prueba	Test cases
+Navegación principal	Main navigation
+De la norma a la evidencia	From regulation to evidence
+Delimita el supuesto y explora roles, alcance y criterios de riesgo.	Define the use case and explore roles, scope and risk criteria.
+Revisa perfiles, medidas de apoyo y evidencias de aprendizaje.	Review audiences, support measures and learning evidence.
+Examina avisos, permisos, supervisión y escalado humano.	Review notices, permissions, oversight and escalation to humans.
+Contrasta el diseño de una política con su aplicación documentada.	Compare policy design with evidence of implementation.
+Explora divulgación, marcado técnico y comunicación comercial.	Explore disclosure, technical marking and commercial communication.
+Demo con casos ficticios. Evaluación preliminar y orientación tecnológica. No constituye dictamen jurídico, certificación ni garantía de cumplimiento.	Demo with fictional cases. Preliminary assessment and technical guidance. It does not constitute legal advice, certification or a guarantee of compliance.
+Módulo	Module
+Caso ficticio	Fictional case
+Configurar	Configure
+Revisar	Review
+Resultados	Results
+Iniciar evaluación	Start assessment
+Explorar casos de prueba	Explore test cases
+Elige un módulo	Choose a module
+La opción no se pudo validar. Selecciona otro valor.	This option could not be validated. Choose another value.
+Configura el supuesto	Configure the case
+Las opciones se limitan a datos ficticios. El borrador se conserva durante esta sesión.	Options are limited to fictional data. The draft is retained for this session.
+Artefactos ficticios del caso	Fictional case artifacts
+Selección sin artefactos adjuntos.	This case has no attached artifacts.
+Volver a casos	Back to cases
+Revisar datos	Review inputs
+Revisa los datos	Review the inputs
+Entrada estructurada completa	Full structured input
+Editar respuestas	Edit answers
+Ejecutar evaluación	Run assessment
+Recuperando fuentes y evaluando el supuesto…	Retrieving sources and assessing the case…
+No se pudo completar la evaluación. Puedes editar el caso o volver a intentarlo.	Assessment could not be completed. Edit the case or try again.
+Informe de evaluación	Assessment report
+#### Exportación	#### Export
+Descargar JSON validado	Download validated JSON
+Inspeccionar recorrido técnico	Inspect the technical trace
+Editar caso	Edit case
+Elegir otro caso	Choose another case
+#### El supuesto	#### The use case
+#### Materias a revisar	#### Topics to review
+#### Evidencia de partida	#### Starting evidence
+Reiniciar evaluación	Reset assessment
+Selecciona un caso ficticio	Select a fictional case
+Volver a módulos	Back to modules
+Configurar caso	Configure case
+Ejecutando el caso CHAT-01…	Running CHAT-01…
+No se pudo ejecutar el ejemplo. El borrador activo se conserva.	The example could not be run. Your draft has been preserved.
+Inspeccionar etapa	Inspect a stage
+El resultado validado de este caso está disponible en la pestaña Salida JSON.	The validated result is available in the JSON output tab.
+Arquitectura y explicabilidad	Architecture and explainability
+Arquitectura conceptual	Conceptual architecture
+Recuperación normativa determinista. Inferencia LLM inactiva.	Deterministic regulatory retrieval. LLM inference inactive.
+Ejecuta CHAT-01 para inspeccionar la entrada, los fragmentos seleccionados y las decisiones del motor.	Run CHAT-01 to inspect the input, selected fragments and engine decisions.
+Ejecutar caso de ejemplo	Run example case
+Traza real de ejecución	Actual execution trace
+Entrada JSON	JSON input
+Recuperación	Retrieval
+Reglas y validación	Rules and validation
+Salida JSON	JSON output
+Etapas registradas	Recorded stages
+Reglas aplicadas y hallazgos	Applied rules and findings
+Evidencias y limitaciones	Evidence and limitations
+Metodología y alcance	Methodology and scope
+Cómo funciona	How it works
+Cómo leer los estados	Reading the statuses
+Ejemplo ficticio: el aviso exigible se observa íntegramente en la primera interacción.	Fictional example: the required notice is fully visible on first interaction.
+Ejemplo ficticio: consta el texto del aviso, pero falta observarlo en el sistema.	Fictional example: notice wording is available, but its display has not been observed.
+Ejemplo ficticio: una grabación omite un aviso que se ha determinado aplicable y exigible.	Fictional example: a recording omits a notice found applicable and enforceable.
+Ejemplo ficticio: la regla de divulgación del despliegue excluye la actividad estrictamente personal.	Fictional example: the deployer disclosure rule excludes strictly personal activity.
+Requisito aplicable y exigible acreditado por evidencia inspeccionada suficiente.	An applicable and enforceable requirement is supported by sufficient inspected evidence.
+Faltan datos decisivos, evidencia suficiente o contraste aplicable al supuesto.	Key facts, sufficient evidence or applicable verification are missing.
+Hay un indicio concreto respecto de un requisito aplicable y exigible.	There is a specific indication concerning an applicable and enforceable requirement.
+Una condición de exclusión está sustentada para el supuesto.	The case supports a condition for exclusion.
+#### Declaración y evidencia	#### Declaration and evidence
+Una declaración recoge lo indicado en el supuesto. Una evidencia inspeccionada tiene un artefacto y un localizador.	A declaration records what the case states. Inspected evidence has an artifact and a locator.
+#### Aplicabilidad y exigibilidad	#### Applicability and enforceability
+La aplicabilidad indica si una obligación corresponde al caso. La exigibilidad indica desde cuándo puede exigirse.	Applicability asks whether an obligation covers the case. Enforceability asks when it can be enforced.
+Fuentes y fecha de corte	Sources and cutoff date
+El catálogo no está disponible para consultar su fecha.	The catalogue date is unavailable.
+El contraste se registra por fragmento con su edición, fuente y alcance. El informe diferencia legislación, directrices y códigos voluntarios.	Verification is recorded for each fragment with its edition, source and scope. The report distinguishes legislation, guidance and voluntary codes.
+Límites por módulo	Limits by module
+Las calificaciones sectoriales requieren hechos y contraste específicos.	Sector-specific classifications require specific facts and verification.
+Asistir a una actividad y demostrar aprendizaje requieren evidencias distintas.	Attendance and learning outcomes require different evidence.
+Un aviso de diseño no acredita primera interacción, accesibilidad ni escalado.	A design notice does not establish first interaction, accessibility or escalation.
+La aprobación documental no acredita la aplicación efectiva.	Document approval does not establish implementation.
+La apariencia visual no acredita origen sintético. Se conservan las limitaciones de las directrices y de consumo.	Appearance alone does not establish synthetic origin. Guidance and consumer-law limits still apply.
+Las ilustraciones visuales representan escenarios ficticios. El motor evalúa los datos estructurados asociados a cada supuesto.	The illustrations depict fictional scenarios. The engine evaluates the structured data associated with each case.
+Módulo del catálogo	Library module
+Todos los módulos	All modules
+Buscar casos ficticios	Search fictional cases
+Por ejemplo, aviso o portfolio	For example, notice or portfolio
+No hay casos para esa búsqueda. Prueba otro término o módulo.	No cases match. Try another term or module.
+El expediente ficticio no aporta evidencias localizables.	This fictional file provides no locatable evidence.
+Versión pendiente	Version pending
+Consultas asociadas	Associated queries
+Citas vinculadas a requisitos	Citations linked to requirements
+Fuente recuperada sin cita vinculada	Retrieved source without a linked citation
+Abrir fragmento oficial contrastado	Open verified official fragment
+Referencia de catálogo sin fragmento contrastado en esta selección.	Catalogue reference without a verified fragment in this selection.
+El motor no devolvió fuentes para este caso.	The engine returned no sources for this case.
+Una fuente puede aparecer como referencia recuperada. La inclusión en esta lista no acredita su vigencia.	A source may be listed as a retrieved reference. Listing does not establish that it is in force.
+Motivos de recuperación	Retrieval reasons
+El resultado no contiene obligaciones evaluadas.	The result contains no assessed obligations.
+Resumen ejecutivo	Executive summary
+Requisitos examinados	Requirements examined
+Aplicabilidad determinada	Applicability determined
+#### Obligaciones por estado	#### Obligations by status
+#### Roles jurídicos	#### Legal roles
+#### Clasificación y riesgo	#### Classification and risk
+Clasificación jurídica sin determinar.	Legal classification undetermined.
+#### Hallazgos principales	#### Main findings
+#### Acciones prioritarias	#### Priority actions
+Limitaciones	Limitations
+El resultado no contiene requisitos examinados.	The result contains no examined requirements.
+Aplicabilidad	Applicability
+Exigibilidad concreta	Case-specific enforceability
+Calendario, evidencias y referencias	Timeline, evidence and references
+Sin calendario general asociado en el resultado.	The result does not link a general application timeline.
+Sin evidencias vinculadas por el motor a este requisito.	The engine did not link evidence to this requirement.
+Evidencias disponibles	Available evidence
+Evidencias de cierre propuestas	Proposed closure evidence
+Entrada JSON validada	Validated JSON input
+Contexto normativo recuperado	Retrieved regulatory context
+Reglas, validación y limitaciones	Rules, validation and limitations
+Salida JSON validada	Validated JSON output
+Resumen	Summary
+Obligaciones	Obligations
+Evidencias	Evidence
+Fuentes	Sources
+Detalle técnico	Technical details
+El contenido original del caso y del motor se conserva en castellano.	Original case and engine content is preserved in Spanish.
+Objeto de la consulta	Subject of the consultation
+Fase del supuesto	Stage of the case
+¿Hay pruebas en condiciones reales?	Is there real-world testing?
+¿Se integra una API de terceros?	Is a third-party API integrated?
+¿Se ofrece bajo nombre propio?	Is it offered under the operator's own name?
+¿Se usa bajo la autoridad del operador?	Is it used under the operator's authority?
+¿Consta una finalidad del anexo III?	Is an Annex III purpose identified?
+Selecciona «No consta» si el supuesto no identifica el uso.	Choose “Unknown” if the case does not identify the use.
+¿Consta que se impartió el taller?	Is there evidence the workshop took place?
+¿Hay evidencia de asistencia?	Is there evidence of attendance?
+¿Hay evidencia de aprendizaje?	Is there evidence of learning?
+La asistencia y el aprendizaje se registran por separado.	Attendance and learning are recorded separately.
+¿Hay interacción directa con personas?	Is there direct interaction with people?
+¿Se declara supervisión humana?	Is human oversight declared?
+¿Las acciones requieren aprobación humana?	Do actions require human approval?
+¿Hay registros de actividad?	Are there activity logs?
+¿Existe derivación a una persona?	Can the case be escalated to a person?
+¿La política está aprobada?	Is the policy approved?
+¿Consta su implantación?	Is implementation documented?
+La aprobación documental y la aplicación efectiva son evidencias distintas.	Approval and actual implementation require different evidence.
+¿Se ha declarado un incidente ficticio?	Has a fictional incident been declared?
+Canal ficticio	Fictional channel
+Finalidad	Purpose
+Formato de la pieza	Content format
+¿Se declara un origen sintético?	Is a synthetic origin declared?
+La apariencia visual no acredita el origen.	Visual appearance does not establish origin.
+¿Consta un aviso visible?	Is a visible notice documented?
+¿Consta marcado técnico?	Is technical marking documented?
+¿Se indica una posible ultrafalsificación?	Is a potential deepfake reported?
+¿Es un texto de interés público?	Is this public-interest text?
+¿Consta revisión humana o control editorial?	Is human review or editorial control documented?
+¿Consta responsabilidad editorial?	Is editorial responsibility documented?
+Sí	Yes
+No consta	Unknown
+Pendiente	Pending
+Actual	Current
+Futura	Future
+No aplica	Not applicable
+Declarada	Declared
+Inspeccionada	Inspected
+Ejecutada	Executed
+Inactiva	Inactive
+Fallida	Failed
+Previsualizada	Previewed
+Caso ficticio · motor local	Fictional case · local engine
+Personal no profesional	Personal, non-professional
+Profesional	Professional
+Comercial	Commercial
+Mixto	Mixed
+Sistema de IA	AI system
+Modelo de IA de uso general	General-purpose AI model
+Investigación previa a la comercialización	Pre-market research
+Desarrollo	Development
+Despliegue	Deployment
+Sitio web	Website
+Otro	Other
+Imagen	Image
+Vídeo	Video
+Texto	Text
+Fragmento contrastado	Verified fragment
+Contraste parcial reportado	Reported partial verification
+Antecedente histórico	Historical background
+Norma	Legislation
+Consolidación	Consolidation
+Directriz	Guidance
+Portal oficial	Official portal
+Propuesta	Proposal
+Código voluntario	Voluntary code
+Referencia de trabajo	Working reference
+No verificado	Unverified
+Cumplimiento demostrado	Demonstrated compliance
+Posible brecha	Possible gap
+Ámbito, roles y clasificación del riesgo	Scope, roles and risk classification
+Artículo 4 · Alfabetización en IA	Article 4 · AI literacy
+Artículo 50.1 y 50.5 · Aviso de interacción y accesibilidad	Articles 50.1 and 50.5 · Interaction notice and accessibility
+Gobernanza y evidencias de implantación	Governance and implementation evidence
+Artículo 50 · Divulgación y marcado técnico	Article 50 · Disclosure and technical marking
+Entrada estructurada	Structured input
+El usuario selecciona y configura un supuesto ficticio.	The user selects and configures a fictional case.
+Caso precargado y opciones permitidas	Preloaded case and allowed options
+Borrador de entrada	Input draft
+Solo se admiten datos ficticios.	Only fictional data is accepted.
+Validación Pydantic	Pydantic validation
+El contrato comprueba los datos y el módulo seleccionado.	The contract verifies the data and selected module.
+Borrador del caso	Case draft
+CaseInput validado	Validated CaseInput
+La validación de estructura no acredita la veracidad de lo declarado.	Structural validation does not establish whether declarations are true.
+Recuperación normativa	Regulatory retrieval
+El motor busca fragmentos del catálogo local por módulo, artículo, apartado y materia.	The engine searches the local catalogue by module, article, paragraph and subject.
+Caso validado y edición del corpus	Validated case and corpus edition
+Fuentes y fragmentos seleccionados	Selected sources and fragments
+El corte normativo y el alcance del contraste limitan la recuperación.	The regulatory cutoff and verification scope constrain retrieval.
+Motor de evaluación	Assessment engine
+El evaluador del módulo aplica reglas identificables al caso y sus evidencias.	The module evaluator applies identifiable rules to the case and evidence.
+Caso, contexto normativo y evidencias	Case, regulatory context and evidence
+Hallazgos y acciones	Findings and actions
+Un dato no acreditado puede mantener un requisito pendiente.	An unverified fact may leave a requirement pending.
+Validación del resultado	Result validation
+Se comprueban estados y referencias entre obligaciones, fuentes, evidencias y hallazgos.	Statuses and references across obligations, sources, evidence and findings are checked.
+Informe generado	Generated report
+Resultado validado	Validated result
+Las comprobaciones de coherencia son técnicas.	Consistency checks are technical.
+Informe y trazabilidad	Report and traceability
+El mismo resultado alimenta la vista, el panel técnico y la descarga JSON.	The same result powers the view, technical panel and JSON download.
+Resultado validado y traza	Validated result and trace
+Informe legible y JSON	Readable report and JSON
+La evaluación es preliminar y está circunscrita al supuesto.	The assessment is preliminary and limited to the case.
+Validación de entrada	Input validation
+Clasificación	Classification
+Contexto	Context
+Acciones	Actions
+Validación de resultado	Result validation
+Inferencia LLM	LLM inference
+Entrada	Input
+Salida	Output
+Pasos de la evaluación	Assessment steps
+Proceso de evaluación	Assessment process
+Entrada ficticia	Fictional input
+Validación	Validation
+Contexto normativo	Regulatory context
+Reglas y evidencias	Rules and evidence
+Informe preliminar	Preliminary report
+obligación	obligation
+obligaciones	obligations
+Abrir {name}	Open {name}
+Examina un caso ficticio, comprueba qué sabe el motor y explora la evidencia que sustenta cada conclusión.	Assess a fictional use case and inspect the evidence behind each conclusion.
+{count} módulos	{count} modules
+{count} casos ficticios	{count} fictional cases
+Escenario ficticio	Fictional scenario
+Evaluación con fecha {date} · Escenario ficticio	Assessment date {date} · Fictional scenario
+{facts} hechos registrados · {artifacts} artefactos ficticios	Recorded facts: {facts} · Fictional artifacts: {artifacts}
+Esquema: {schema} · Reglas: {rules} · Corpus: {catalog}	Schema: {schema} · Rules: {rules} · Corpus: {catalog}
+Catálogo {version} · Corte editorial {date}	Catalogue {version} · Editorial cutoff {date}
+Pregunta de evaluación · ¿Qué puede concluirse sobre {topic} en este supuesto?	Assessment question · What can this case establish about {topic}?
+{visible} de {total} casos ficticios	{visible} of {total} fictional cases
+Configurar {case}	Configure {case}
+Consulta del fragmento: {date}	Fragment checked on: {date}
+Localizador: {locator}	Locator: {locator}
+Casos destacados	Featured cases
+Explorar {case}	Explore {case}
+Completado	Completed
+Paso actual	Current step
+Pendiente de completar	Upcoming
+Saltar al contenido	Skip to content
+Volver arriba	Back to top
+Contexto, controles y evidencias	Context, controls and evidence
+Artículo o apartado: {article}	Article or paragraph: {article}
+Evidencias pendientes	Outstanding evidence
+Consulta las acciones de cierre y el estado de cada requisito.	Review the closure actions and the status of each requirement.
+AI Act: normativa, fuentes y evidencias	AI Act: regulation, sources and evidence
+Explorar caso	Explore case
+Fecha de evaluación: {date}	Assessment date: {date}
+Falta aportar evidencia para estos requisitos.	Evidence is still needed for these requirements.
+Los documentos normativos y el JSON conservan su idioma original.	Regulatory documents and the JSON retain their original language.
+Claves de transparencia	Transparency essentials
+Guía de transparencia	Transparency guide
+Contenido sintético: describe cómo se genera o modifica un contenido. La apariencia visual no demuestra el uso de IA.	Synthetic content describes how content is generated or modified. Appearance does not establish AI use.
+Ultrafalsificación: exige comprobar los criterios aplicables, además del posible origen sintético.	Deepfake classification requires checking the applicable criteria as well as possible synthetic origin.
+Aviso visible: lo que percibe la persona. Marcado técnico: información detectable por máquina que requiere una comprobación distinta.	A visible notice is what a person perceives. Technical marking is machine-readable information that requires a separate check.
+Proveedor: quien suministra el sistema en los términos del Reglamento. Responsable del despliegue: quien lo usa bajo su autoridad. El requisito determina a cuál corresponde la obligación.	The provider supplies the system within the meaning of the Regulation. The deployer uses it under its authority. Each requirement determines which actor is responsible.
+Dónde están las evidencias	Where to find the evidence
+Guía de lectura	Reading guide
+Consulta la justificación y las referencias de cada requisito en Obligaciones.	Read each requirement’s reasoning and references in Obligations.
+Paso {number}	Step {number}
+Responsable sugerido: {owner}	Suggested owner: {owner}
+Evidencia de cierre: {evidence}	Closure evidence: {evidence}
+Criterio de aceptación: {criterion}	Acceptance criterion: {criterion}
+Este requisito no tiene fuentes vinculadas.	This requirement has no linked sources.
+Idioma	Language
+Evidencias y declaraciones del caso	Case evidence and statements
+El supuesto no incluye artefactos adjuntos.	This scenario has no attached artefacts.
+**Hechos registrados en el supuesto**	**Facts recorded in the scenario**
+Datos evaluados en este caso	Data evaluated in this case
+Contexto de despliegue	Deployment context
+Versión de la política	Policy version
+Afirmación comercial	Commercial claim
+Primera exposición	First exposure
+**Permisos declarados**	**Declared permissions**
+Permitido	Allowed
+Bloqueado	Blocked
+Canal	Channel
+Uso declarado	Declared use
+Origen sintético	Synthetic origin
+Aviso visible	Visible notice
+Marcado técnico	Technical marking
+Material disponible	Material available
+Destinatarios	Audience
+Temario	Topics
+Ilustración generada mediante IA. No constituye evidencia.	AI-generated illustration. It does not constitute evidence.
+Ilustración provisional. Fotografía conceptual pendiente.	Temporary illustration. Concept photograph pending.
+Consulta AI Act	AI Act Consultation
+Formación y alfabetización	AI Literacy & Training
+Chatbots y agentes	Chatbots & Agents
+Políticas internas	Internal AI Policies
+Transparencia de IA	AI Transparency Check
+Citas vinculadas a hallazgos	Citations linked to findings
+El motor evalúa los datos estructurados de los casos ficticios.	The engine evaluates the structured data in the fictional cases.
+Ilustraciones generadas mediante IA (ChatGPT) para B Chill. Los escenarios representados son ficticios.	AI-generated illustrations (ChatGPT) created for B Chill. The scenarios depicted are fictional.
+Catálogo sintético de demostración. No contiene fragmentos normativos verificados y esta evaluación no valida el cumplimiento jurídico.	Synthetic demonstration catalogue. It contains no verified legal excerpts and this assessment does not establish legal compliance.
+Fecha de referencia del catálogo sintético: {date}	Synthetic catalogue reference date: {date}
+Identifica la edición de prueba, no una fecha de vigencia normativa.	This identifies the test edition. It does not indicate when a regulation applies.
+Las consultas del motor quedan en la traza. La demo no recuperó fragmentos normativos verificados.	The engine queries appear in the trace. The demo retrieved no verified legal excerpts.
+Fecha de evaluación fijada en el caso ficticio: {date}	Assessment date set in the fictional case: {date}
+Fuentes y fecha de referencia	Sources and reference date
+Consultar datos del caso	View case data
+Ver resultado de demostración	View demonstration result
+Descargar JSON de demostración	Download demonstration JSON
+Datos ficticios de solo lectura. El informe corresponde a estos valores.	Read-only fictional data. The report corresponds to these values.
+Resultados precalculados para casos ficticios. La demo no realiza evaluaciones jurídicas en tiempo real.	Precomputed results for fictional cases. The demo does not perform legal assessments in real time.
+Explora casos ficticios, consulta sus informes precalculados y descubre la evidencia asociada.	Explore fictional cases, view their precomputed reports and discover the associated evidence.
+Ver informe de ejemplo	View example report
+Recorrido ilustrativo	Illustrative walkthrough
+El informe precalculado no incluye citas normativas verificadas.	The precomputed report contains no verified regulatory citations.
+Sin evidencias vinculadas a este requisito.	No evidence linked to this requirement.
+Hallazgos y limitaciones	Findings and limitations
+El usuario consulta un supuesto ficticio.	The visitor reviews a fictional case.
+Datos de solo lectura	Read-only data
+Validación de datos	Data validation
+Se comprueba la estructura del informe publicado.	The published report is checked for structural consistency.
+Entrada e informe	Input and report
+Informe coherente	Consistent report
+Un análisis jurídico requeriría fuentes contrastadas.	A legal assessment would require verified sources.
+Referencias de contexto	Contextual references
+Evaluación conceptual	Conceptual assessment
+Un evaluador vincularía los requisitos y las evidencias.	An evaluator would link requirements to evidence.
+Supuesto y evidencias	Case and evidence
+Informe publicado	Published report
+Relaciones verificables	Verifiable relationships
+La vista y la descarga muestran el mismo informe precalculado.	The report view and download show the same precomputed report.
+Iniciar recorrido	Start walkthrough
+Las ilustraciones representan casos ficticios con informes precalculados.	The illustrations depict fictional cases with precomputed reports.
+Demostración de evaluación	Assessment demonstration
+Supuesto	Case
+Sujeto obligado	Obligated party

@@ -1,0 +1,174 @@
+{
+  "schema_version": "demo-1",
+  "precomputed": true,
+  "input": {
+    "case_id": "TR08",
+    "title": "Transición temporal",
+    "fictional": true,
+    "evaluation_date": "2026-12-09",
+    "details": {
+      "purpose": "Evaluar transparencia del supuesto: Transición temporal",
+      "event_date": null,
+      "module": "transparency",
+      "channel": "website",
+      "purpose_type": "commercial",
+      "manipulated": "unknown",
+      "photorealistic": "unknown",
+      "content_medium": "unknown",
+      "artistic_context": "unknown",
+      "human_editorial_review": "unknown",
+      "editorial_responsibility": "unknown",
+      "material_available": "unknown",
+      "release_date": null,
+      "marketed_before_august_2026": "yes",
+      "interactive_component": "unknown",
+      "decisive_source_available": "unknown",
+      "biometric_or_emotion": "unknown",
+      "synthetic_origin": "unknown",
+      "visible_disclosure": "unknown",
+      "technical_marking": "unknown",
+      "potential_deepfake": "unknown",
+      "public_interest_text": "unknown",
+      "commercial_claim": null,
+      "first_exposure": null,
+      "creation_date": null,
+      "publication_date": null
+    },
+    "facts": [
+      {
+        "id": "F-01",
+        "statement": "Se estipula la comercialización del generador en julio de 2026.",
+        "kind": "declared"
+      }
+    ],
+    "artifacts": []
+  },
+  "result": {
+    "case_id": "TR08",
+    "title": "Transición temporal",
+    "modules": [
+      "transparency"
+    ],
+    "evaluation_date": "2026-12-09",
+    "scope": "Evaluar transparencia del supuesto: Transición temporal",
+    "executive_summary": "Origen no verificado. La apariencia visual, incluido el fotorrealismo, no acredita IA. Se revisan por separado divulgación, marcado y contexto.",
+    "roles": [],
+    "classification": null,
+    "limitations": [
+      "Evaluación preliminar y orientación tecnológica. Quedan fuera las certificaciones y los dictámenes jurídicos.",
+      "Las declaraciones y los artefactos ficticios se limitan al supuesto evaluado.",
+      "Consultas sin fundamento normativo unívoco para la fecha: notice, presentation, scope, roles, application, transition, personal, deepfake, marking, biometrics, disclosure, consumer."
+    ],
+    "obligations": [
+      {
+        "id": "R-01",
+        "title": "Marcado técnico de salidas sintéticas",
+        "subject": "Proveedor",
+        "applicability": "pending",
+        "enforceability": "pending",
+        "legal_status": "unverified",
+        "rationale": "Valorar generación sintética, marcado legible por máquina, detectabilidad y excepciones de edición. La transición del artículo 111.4 afecta a este apartado.",
+        "evidence_ids": []
+      },
+      {
+        "id": "R-02",
+        "title": "Información sobre emociones y categorización biométrica",
+        "subject": "Responsable del despliegue",
+        "applicability": "pending",
+        "enforceability": "pending",
+        "legal_status": "unverified",
+        "rationale": "Solo si se emplean esos sistemas; se comprueban alcance y excepciones.",
+        "evidence_ids": []
+      },
+      {
+        "id": "R-03",
+        "title": "Divulgación de ultrafalsificación audiovisual",
+        "subject": "Responsable del despliegue",
+        "applicability": "pending",
+        "enforceability": "pending",
+        "legal_status": "unverified",
+        "rationale": "Verificar criterios de ultrafalsificación. En obras manifiestamente artísticas procede examinar la divulgación adaptada.",
+        "evidence_ids": []
+      },
+      {
+        "id": "R-04",
+        "title": "Divulgación de texto de interés público",
+        "subject": "Responsable del despliegue",
+        "applicability": "pending",
+        "enforceability": "pending",
+        "legal_status": "unverified",
+        "rationale": "Valorar publicación informativa, revisión humana o control editorial y responsabilidad editorial.",
+        "evidence_ids": []
+      }
+    ],
+    "evidence": [
+      {
+        "id": "E-01",
+        "status": "declared",
+        "description": "Se estipula la comercialización del generador en julio de 2026.",
+        "input_ref": "F-01",
+        "locator": null
+      }
+    ],
+    "findings": [
+      {
+        "id": "H-01",
+        "summary": "Origen no verificado. La apariencia visual, incluido el fotorrealismo, no acredita IA. Manipulación declarada: unknown.",
+        "evidence_ids": [],
+        "obligation_ids": []
+      },
+      {
+        "id": "H-02",
+        "summary": "Aviso visible: unknown; marcado técnico: unknown. La primera exposición y las propiedades técnicas requieren evidencias distintas.",
+        "evidence_ids": [],
+        "obligation_ids": []
+      },
+      {
+        "id": "H-03",
+        "summary": "El contenido sintético no implica ultrafalsificación; comprobar semejanza con referentes existentes y apariencia engañosa. La calificación de ultrafalsificación sigue abierta.",
+        "evidence_ids": [],
+        "obligation_ids": []
+      }
+    ],
+    "detailed_findings": [
+      {
+        "id": "D-01",
+        "summary": "Finalidad: commercial. La exclusión personal del art. 2.10 se limita al responsable del despliegue.",
+        "evidence_ids": [],
+        "obligation_ids": []
+      },
+      {
+        "id": "D-02",
+        "summary": "Revisión humana o editorial: unknown; responsabilidad editorial: unknown.",
+        "evidence_ids": [],
+        "obligation_ids": []
+      },
+      {
+        "id": "D-03",
+        "summary": "Revisar por separado la comunicación al consumidor, su contexto y el efecto probable en la decisión comercial.",
+        "evidence_ids": [],
+        "obligation_ids": []
+      }
+    ],
+    "controls": [
+      {
+        "id": "C-01",
+        "title": "Presentación visible, accesibilidad y archivo de evidencias",
+        "status": "unverified",
+        "evidence_ids": []
+      }
+    ],
+    "actions": [
+      {
+        "id": "A-01",
+        "action": "Conservar una copia ficticia, su fecha y su procedencia.",
+        "suggested_owner": "Responsable del caso",
+        "closure_evidence": "Ficha de procedencia, medio y registro de primera exposición.",
+        "acceptance_criterion": "Revisar el artefacto y su cobertura.",
+        "finding_ids": [
+          "H-01"
+        ]
+      }
+    ]
+  }
+}

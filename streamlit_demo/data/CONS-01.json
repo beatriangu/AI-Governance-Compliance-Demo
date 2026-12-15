@@ -1,0 +1,109 @@
+{
+  "schema_version": "demo-1",
+  "precomputed": true,
+  "input": {
+    "case_id": "CONS-01",
+    "title": "Asistente interno ficticio",
+    "fictional": true,
+    "evaluation_date": "2026-12-09",
+    "details": {
+      "purpose": "Orientar sobre el rol en la integración de un asistente",
+      "event_date": null,
+      "module": "consultation",
+      "phase": "unknown",
+      "real_world_testing": "unknown",
+      "subject_kind": "unknown",
+      "annex_i_safety_product": "unknown",
+      "third_party_conformity": "unknown",
+      "annex_iii_use": "unknown",
+      "profiling": "unknown",
+      "third_party_api": "unknown",
+      "supplies_under_own_name": "unknown",
+      "uses_under_authority": "unknown",
+      "actor_roles": [],
+      "deployment_context": "Uso interno en la UE",
+      "questions": [
+        "¿Qué rol debe analizarse?"
+      ]
+    },
+    "facts": [],
+    "artifacts": []
+  },
+  "result": {
+    "case_id": "CONS-01",
+    "title": "Asistente interno ficticio",
+    "modules": [
+      "consultation"
+    ],
+    "evaluation_date": "2026-12-09",
+    "scope": "Orientar sobre el rol en la integración de un asistente",
+    "executive_summary": "Orientación preliminar sobre ámbito, rol y riesgo jurídico.",
+    "roles": [
+      "Roles jurídicos por determinar."
+    ],
+    "classification": {
+      "legal_risk": null,
+      "operational_risk": null,
+      "rationale": "La clasificación jurídica requiere finalidad prevista, sector, función y contraste con el artículo 6 y los anexos pertinentes."
+    },
+    "limitations": [
+      "Evaluación preliminar y orientación tecnológica. Quedan fuera las certificaciones y los dictámenes jurídicos.",
+      "Las declaraciones y los artefactos ficticios se limitan al supuesto evaluado.",
+      "Consultas sin fundamento normativo unívoco para la fecha: scope, research, roles, gpai, risk, application."
+    ],
+    "obligations": [
+      {
+        "id": "R-01",
+        "title": "Ámbito y obligaciones potenciales",
+        "subject": "Operador por determinar",
+        "applicability": "pending",
+        "enforceability": "pending",
+        "legal_status": "unverified",
+        "rationale": "Determinar el rol, ámbito y finalidad antes de aplicar deberes de transparencia, alto riesgo o GPAI.",
+        "evidence_ids": []
+      }
+    ],
+    "evidence": [],
+    "findings": [
+      {
+        "id": "H-01",
+        "summary": "Fase: unknown; contexto: Uso interno en la UE. Confirmar mercado, servicio y uso de resultados en la UE.",
+        "evidence_ids": [],
+        "obligation_ids": []
+      },
+      {
+        "id": "H-02",
+        "summary": "Objeto: por determinar. Integrar una API de terceros no atribuye por sí solo el rol de proveedor del modelo GPAI.",
+        "evidence_ids": [],
+        "obligation_ids": []
+      },
+      {
+        "id": "H-03",
+        "summary": "La clasificación jurídica requiere finalidad prevista, sector, función y contraste con el artículo 6 y los anexos pertinentes. RAG, generación y agentes no bastan para clasificar el sistema.",
+        "evidence_ids": [],
+        "obligation_ids": []
+      }
+    ],
+    "detailed_findings": [
+      {
+        "id": "D-01",
+        "summary": "Considerar importador, distribuidor, fabricante y representante autorizado solo si su función aparece en la cadena.",
+        "evidence_ids": [],
+        "obligation_ids": []
+      }
+    ],
+    "controls": [],
+    "actions": [
+      {
+        "id": "A-01",
+        "action": "Documentar la cadena de actores, fase y uso previsto.",
+        "suggested_owner": "Responsable del caso",
+        "closure_evidence": "Ficha del sistema, mercado, proveedor y usuario profesional.",
+        "acceptance_criterion": "Revisar el artefacto y su cobertura.",
+        "finding_ids": [
+          "H-01"
+        ]
+      }
+    ]
+  }
+}

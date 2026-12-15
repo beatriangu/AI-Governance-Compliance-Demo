@@ -1,0 +1,142 @@
+{
+  "schema_version": "demo-1",
+  "precomputed": true,
+  "input": {
+    "case_id": "POL-01",
+    "title": "Política ficticia de uso de IA",
+    "fictional": true,
+    "evaluation_date": "2026-12-09",
+    "details": {
+      "purpose": "Revisar diseño e implantación",
+      "event_date": null,
+      "module": "policies",
+      "policy_version": "0.1-ficticia",
+      "audience": [],
+      "approved": "yes",
+      "implemented": "unknown",
+      "controls_described": [],
+      "incident_reported": "unknown"
+    },
+    "facts": [],
+    "artifacts": []
+  },
+  "result": {
+    "case_id": "POL-01",
+    "title": "Política ficticia de uso de IA",
+    "modules": [
+      "policies"
+    ],
+    "evaluation_date": "2026-12-09",
+    "scope": "Revisar diseño e implantación",
+    "executive_summary": "La aprobación declarada no acredita la aplicación efectiva de la política.",
+    "roles": [],
+    "classification": null,
+    "limitations": [
+      "Evaluación preliminar y orientación tecnológica. Quedan fuera las certificaciones y los dictámenes jurídicos.",
+      "Las declaraciones y los artefactos ficticios se limitan al supuesto evaluado.",
+      "Consultas sin fundamento normativo unívoco para la fecha: measures, application."
+    ],
+    "obligations": [
+      {
+        "id": "R-01",
+        "title": "Alfabetización, si el operador está comprendido en el artículo 4",
+        "subject": "Proveedor o responsable del despliegue, por determinar",
+        "applicability": "pending",
+        "enforceability": "pending",
+        "legal_status": "unverified",
+        "rationale": "La existencia de una política interna no demuestra medidas de formación. Los demás controles se examinan por separado.",
+        "evidence_ids": []
+      }
+    ],
+    "evidence": [],
+    "findings": [
+      {
+        "id": "H-01",
+        "summary": "Aprobación declarada: yes. Implantación declarada: unknown. El documento y su aplicación requieren evidencias distintas.",
+        "evidence_ids": [],
+        "obligation_ids": []
+      },
+      {
+        "id": "H-02",
+        "summary": "Controles descritos: ninguno identificado.",
+        "evidence_ids": [],
+        "obligation_ids": []
+      },
+      {
+        "id": "H-03",
+        "summary": "Incidente declarado: unknown. Revisar canal y trazabilidad según el supuesto.",
+        "evidence_ids": [],
+        "obligation_ids": []
+      }
+    ],
+    "detailed_findings": [],
+    "controls": [
+      {
+        "id": "C-01",
+        "title": "Herramientas autorizadas",
+        "status": "unverified",
+        "evidence_ids": []
+      },
+      {
+        "id": "C-02",
+        "title": "Responsabilidades",
+        "status": "unverified",
+        "evidence_ids": []
+      },
+      {
+        "id": "C-03",
+        "title": "Datos personales y confidenciales",
+        "status": "unverified",
+        "evidence_ids": []
+      },
+      {
+        "id": "C-04",
+        "title": "Cuentas personales",
+        "status": "unverified",
+        "evidence_ids": []
+      },
+      {
+        "id": "C-05",
+        "title": "Revisión humana",
+        "status": "unverified",
+        "evidence_ids": []
+      },
+      {
+        "id": "C-06",
+        "title": "Envío de información",
+        "status": "unverified",
+        "evidence_ids": []
+      },
+      {
+        "id": "C-07",
+        "title": "Gestión de incidentes",
+        "status": "unverified",
+        "evidence_ids": []
+      },
+      {
+        "id": "C-08",
+        "title": "Formación",
+        "status": "unverified",
+        "evidence_ids": []
+      },
+      {
+        "id": "C-09",
+        "title": "Registros",
+        "status": "unverified",
+        "evidence_ids": []
+      }
+    ],
+    "actions": [
+      {
+        "id": "A-01",
+        "action": "Contrastar la política con registros de uso, revisión e incidentes.",
+        "suggested_owner": "Responsable del caso",
+        "closure_evidence": "Versión aprobada, muestra de registros y responsable de implantación.",
+        "acceptance_criterion": "Revisar el artefacto y su cobertura.",
+        "finding_ids": [
+          "H-01"
+        ]
+      }
+    ]
+  }
+}

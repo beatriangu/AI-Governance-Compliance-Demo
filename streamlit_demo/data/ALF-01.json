@@ -1,0 +1,103 @@
+{
+  "schema_version": "demo-1",
+  "precomputed": true,
+  "input": {
+    "case_id": "ALF-01",
+    "title": "Taller ficticio para atención al cliente",
+    "fictional": true,
+    "evaluation_date": "2026-12-09",
+    "details": {
+      "purpose": "Revisar el diseño de un taller",
+      "event_date": null,
+      "module": "literacy",
+      "audience": [
+        "Atención al cliente"
+      ],
+      "topics": [
+        "Revisión humana",
+        "Minimización"
+      ],
+      "use_context": null,
+      "prior_knowledge": null,
+      "competencies": [],
+      "risks": [],
+      "attendance": "unknown",
+      "review_cycle": null,
+      "delivery": "unknown",
+      "learning_evidence": "unknown"
+    },
+    "facts": [],
+    "artifacts": []
+  },
+  "result": {
+    "case_id": "ALF-01",
+    "title": "Taller ficticio para atención al cliente",
+    "modules": [
+      "literacy"
+    ],
+    "evaluation_date": "2026-12-09",
+    "scope": "Revisar el diseño de un taller",
+    "executive_summary": "Se revisa el diseño formativo y se distingue la evidencia de asistencia de la de aprendizaje.",
+    "roles": [],
+    "classification": null,
+    "limitations": [
+      "Evaluación preliminar y orientación tecnológica. Quedan fuera las certificaciones y los dictámenes jurídicos.",
+      "Las declaraciones y los artefactos ficticios se limitan al supuesto evaluado.",
+      "Consultas sin fundamento normativo unívoco para la fecha: measures, application."
+    ],
+    "obligations": [
+      {
+        "id": "R-01",
+        "title": "Medidas de apoyo a la alfabetización",
+        "subject": "Proveedor o responsable del despliegue, por determinar",
+        "applicability": "pending",
+        "enforceability": "pending",
+        "legal_status": "unverified",
+        "rationale": "El artículo 4 prevé medidas contextualizadas; la evidencia de un taller aislado no demuestra su suficiencia.",
+        "evidence_ids": []
+      }
+    ],
+    "evidence": [],
+    "findings": [
+      {
+        "id": "H-01",
+        "summary": "Destinatarios: 1 perfiles; temario declarado: 2 temas.",
+        "evidence_ids": [],
+        "obligation_ids": []
+      },
+      {
+        "id": "H-02",
+        "summary": "Impartición: unknown; asistencia: unknown; aprendizaje: unknown.",
+        "evidence_ids": [],
+        "obligation_ids": []
+      },
+      {
+        "id": "H-03",
+        "summary": "Falta documentar: contexto de uso, conocimientos previos, competencias, riesgos, supervisión y actualización.",
+        "evidence_ids": [],
+        "obligation_ids": []
+      }
+    ],
+    "detailed_findings": [],
+    "controls": [
+      {
+        "id": "C-01",
+        "title": "Seguimiento pedagógico y actualización",
+        "status": "unverified",
+        "evidence_ids": []
+      }
+    ],
+    "actions": [
+      {
+        "id": "A-01",
+        "action": "Proponer un ejercicio por perfil y revisar la aplicación práctica.",
+        "suggested_owner": "Responsable del caso",
+        "closure_evidence": "Material, registro de participación y muestra de aprendizaje.",
+        "acceptance_criterion": "Revisar el artefacto y su cobertura.",
+        "finding_ids": [
+          "H-02"
+        ]
+      }
+    ]
+  }
+}

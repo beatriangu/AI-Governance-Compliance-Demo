@@ -1,0 +1,145 @@
+{
+  "schema_version": "demo-1",
+  "precomputed": true,
+  "input": {
+    "case_id": "CHAT-01",
+    "title": "Chatbot ficticio de atención al cliente",
+    "fictional": true,
+    "evaluation_date": "2026-12-09",
+    "details": {
+      "purpose": "Resolver consultas de pedidos",
+      "event_date": null,
+      "module": "chatbots",
+      "direct_interaction": "yes",
+      "human_oversight": "unknown",
+      "permissions": [
+        {
+          "action": "Consultar estado",
+          "resource": "Pedido ficticio",
+          "authorisation": "allowed"
+        },
+        {
+          "action": "Reembolsar",
+          "resource": "Pedido ficticio",
+          "authorisation": "blocked"
+        }
+      ],
+      "activity_records": "unknown",
+      "autonomous_actions": "unknown",
+      "human_approval": "unknown",
+      "escalates_to_human": "unknown",
+      "notice_artifact_id": "ART-NOTICE",
+      "territory": null,
+      "offering_actor": null,
+      "deploying_actor": null
+    },
+    "facts": [],
+    "artifacts": [
+      {
+        "id": "ART-NOTICE",
+        "title": "Aviso sintético",
+        "excerpt": "Estás conversando con un asistente automatizado. Puedes solicitar atención humana.",
+        "locator": "Pantalla inicial, texto encima del campo de consulta",
+        "fictional": true
+      }
+    ]
+  },
+  "result": {
+    "case_id": "CHAT-01",
+    "title": "Chatbot ficticio de atención al cliente",
+    "modules": [
+      "chatbots"
+    ],
+    "evaluation_date": "2026-12-09",
+    "scope": "Diseño del aviso de interacción, permisos y supervisión humana en un supuesto ficticio.",
+    "executive_summary": "Aviso de interacción: No verificado. Se inspeccionó el texto de un aviso de diseño. Su primera exposición, accesibilidad y derivación quedan sin verificar. Falta fundamento legislativo independiente, aplicable a la fecha y unívoco para: art. 50.1, art. 50.5, art. 2, art. 3, art. 113, art. 111.",
+    "roles": [
+      "Proveedor y responsable del despliegue: por determinar."
+    ],
+    "classification": {
+      "legal_risk": null,
+      "operational_risk": "Revisar accesos a pedidos, acciones restringidas y escalado humano.",
+      "rationale": "Los permisos son declaraciones de diseño. Falta el ámbito territorial del supuesto."
+    },
+    "limitations": [
+      "Evaluación preliminar y orientación tecnológica. Quedan fuera las certificaciones y los dictámenes jurídicos.",
+      "El tratamiento de datos requiere una revisión separada de finalidad, acceso y minimización.",
+      "Solo se inspeccionan artefactos ficticios y declaraciones del caso; queda pendiente la observación del sistema desplegado.",
+      "La calificación de roles y la clasificación jurídica de riesgo quedan pendientes.",
+      "Consultas sin fragmento legislativo unívoco contrastado: art. 50.1, art. 50.5, art. 2, art. 3, art. 113, art. 111.",
+      "La fecha de exigibilidad requiere una revisión editorial vinculada al texto de aplicación y transición."
+    ],
+    "obligations": [
+      {
+        "id": "R-01",
+        "title": "Aviso de interacción y presentación (arts. 50.1 y 50.5)",
+        "subject": "Sujeto jurídico por determinar",
+        "applicability": "pending",
+        "enforceability": "pending",
+        "legal_status": "unverified",
+        "rationale": "Falta fundamento legislativo independiente, aplicable a la fecha y unívoco para: art. 50.1, art. 50.5, art. 2, art. 3, art. 113, art. 111.",
+        "evidence_ids": [
+          "E-01"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "id": "E-01",
+        "status": "inspected",
+        "description": "Aviso sintético. Se examinó el texto aportado como diseño del aviso.",
+        "input_ref": "ART-NOTICE",
+        "locator": "Pantalla inicial, texto encima del campo de consulta"
+      }
+    ],
+    "findings": [
+      {
+        "id": "H-01",
+        "summary": "Se inspeccionó el texto de un aviso de diseño. Su primera exposición, accesibilidad y derivación quedan sin verificar.",
+        "evidence_ids": [
+          "E-01"
+        ],
+        "obligation_ids": [
+          "R-01"
+        ]
+      },
+      {
+        "id": "H-02",
+        "summary": "Permisos declarados: 1 habilitados, 1 bloqueados. La disponibilidad de supervisión humana es desconocida. Revisar el alcance de los permisos habilitados o desconocidos. Acciones autónomas: unknown; aprobación: unknown; registros: unknown; escalado: unknown.",
+        "evidence_ids": [],
+        "obligation_ids": []
+      }
+    ],
+    "detailed_findings": [],
+    "controls": [
+      {
+        "id": "C-01",
+        "title": "Permisos y derivación humana",
+        "status": "unverified",
+        "evidence_ids": []
+      }
+    ],
+    "actions": [
+      {
+        "id": "A-01",
+        "action": "Aportar una prueba ficticia de la primera interacción y revisar el aviso.",
+        "suggested_owner": "Responsable de producto",
+        "closure_evidence": "Captura accesible o transcripción de la primera interacción con fecha y versión.",
+        "acceptance_criterion": "La revisión identifica cuándo aparece el aviso y cómo se presenta.",
+        "finding_ids": [
+          "H-01"
+        ]
+      },
+      {
+        "id": "A-02",
+        "action": "Probar permisos y escalado bajo un flujo ficticio.",
+        "suggested_owner": "Responsable del servicio",
+        "closure_evidence": "Registro sintético con prueba de acceso autorizado, rechazo de acción restringida y derivación.",
+        "acceptance_criterion": "Cada permiso declarado tiene una prueba y la ruta humana queda documentada.",
+        "finding_ids": [
+          "H-02"
+        ]
+      }
+    ]
+  }
+}

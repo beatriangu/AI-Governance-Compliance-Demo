@@ -1,0 +1,22 @@
+Evaluar transparencia del supuesto: {topic}	Assess transparency in the following case: {topic}
+La fecha general de aplicación del aviso es {date}.	The general application date for the notice is {date}.
+Manipulación declarada: {status}.	Declared manipulation: {status}.
+Aviso visible: {notice}; marcado técnico: {marking}. La primera exposición y las propiedades técnicas requieren evidencias distintas.	Visible notice: {notice}. Technical marking: {marking}. First exposure and technical properties require separate evidence.
+Finalidad: {purpose}. La exclusión personal del art. 2.10 se limita al responsable del despliegue.	Purpose: {purpose}. The personal-use exclusion in Article 2(10) is limited to the deployer.
+Revisión humana o editorial: {review}; responsabilidad editorial: {responsibility}.	Human review or editorial control: {review}. Editorial responsibility: {responsibility}.
+Aprobación declarada: {approved}. Implantación declarada: {implemented}. El documento y su aplicación requieren evidencias distintas.	Declared approval: {approved}. Declared implementation: {implemented}. The document and its implementation require separate evidence.
+Incidente declarado: {incident}. Revisar canal y trazabilidad según el supuesto.	Declared incident: {incident}. Review reporting and traceability in the scenario.
+Impartición: {delivery}; asistencia: {attendance}; aprendizaje: {learning}.	Delivery: {delivery}. Attendance: {attendance}. Learning: {learning}.
+Destinatarios: {groups} perfiles; temario declarado: {topics} temas.	Audience profiles: {groups}. Declared topics: {topics}.
+Falta documentar: {items}.	Still to document: {items}.
+Fase: {phase}; contexto: {context}. Confirmar mercado, servicio y uso de resultados en la UE.	Stage: {phase}. Context: {context}. Confirm placement on the market, putting into service and use of outputs in the EU.
+Objeto: {subject}. Integrar una API de terceros no atribuye por sí solo el rol de proveedor del modelo GPAI.	Subject: {subject}. Integrating a third-party API alone does not make the operator the GPAI model provider.
+Permisos declarados: {permissions}.	Declared permissions: {permissions}.
+Acciones autónomas: {autonomous}; aprobación: {approval}; registros: {records}; escalado: {handoff}.	Autonomous actions: {autonomous}. Approval: {approval}. Logs: {records}. Escalation: {handoff}.
+Controles descritos: {controls}.	Controls described: {controls}.
+Rol declarado, pendiente de verificar: {actor}	Declared role, pending verification: {actor}
+Actor que ofrece el sistema (declarado): {actor}	Actor offering the system (declared): {actor}
+Actor que lo despliega (declarado): {actor}	Actor deploying the system (declared): {actor}
+Consultas sin fragmento legislativo unívoco contrastado: {articles}.	Queries without a verified, unambiguous legislative fragment: {articles}.
+Falta fundamento legislativo independiente, aplicable a la fecha y unívoco para: {articles}.	An independent, date-applicable and unambiguous legislative basis is missing for: {articles}.
+Aviso de interacción: {status}.	Interaction notice: {status}.
